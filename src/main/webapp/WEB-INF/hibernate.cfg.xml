@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 5.3//EN"
+        "http://hibernate.org/dtd/hibernate-configuration-5.3.dtd">
+
+<hibernate-configuration>
+	<session-factory>
+
+		<!-- Database connection settings -->
+		<property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/techstack</property>
+		<property name="hibernate.connection.username">root</property>
+		<property name="hibernate.connection.password">root</property>
+
+		<!-- JDBC connection pool (optional) -->
+
+		<!-- SQL dialect -->
+		<property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+
+		<!-- Show and format SQL -->
+
+		<!-- Auto update the schema -->
+		<property name="hibernate.hbm2ddl.auto">update</property>
+
+		<!-- Annotated class mapping -->
+		<mapping class="com.techstack.model.User" />
+		<mapping class="com.techstack.model.Skill" />
+		<mapping class="com.techstack.model.Project" />
+		<mapping class="com.techstack.model.Education" />
+		<mapping class="com.techstack.model.Experience" />
+		<mapping class="com.techstack.model.Achievement" />
+		<mapping class="com.techstack.model.SocialLink" />
+		<mapping class="com.techstack.model.AboutMe" />
+		<mapping class="com.techstack.model.LanguageKnown" />
+
+
+
+
+
+	</session-factory>
+</hibernate-configuration>
